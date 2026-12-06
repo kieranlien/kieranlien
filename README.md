@@ -4,7 +4,7 @@
 
 具备前端、Go 后端与 AI Agent 应用开发经验的全栈工程师。以 Python 与 Linux 入门编程，2021 年转向前端（Vue / React / Next.js / UniApp），2024 年学习 Java 与微服务，2025 年开始做 AI Agent 应用，2026 年独立负责 Go 后端项目，能把一个 AI 功能从后端一路交付到前端。
 
-[![GitHub](https://img.shields.io/badge/GitHub-cian--lien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/cian-lien)
+[![GitHub](https://img.shields.io/badge/GitHub-kieranlien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kieranlien)
 [![Email](https://img.shields.io/badge/Email-cianlien06%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cianlien06@gmail.com)
 [![Open to Work](https://img.shields.io/badge/Open%20to%20Work-广州%20%2F%20深圳-16a34a?style=flat-square)](mailto:cianlien06@gmail.com)
 
@@ -60,19 +60,19 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/cian-lien/CandleAxis"><strong>CandleAxis</strong></a><br>
+  <a href="https://github.com/kieranlien/CandleAxis"><strong>CandleAxis</strong></a><br>
   <sub>交互式 Flutter K 线图表库，支持技术指标、买卖点标记和绘图，附 iOS 与 Android 演示。</sub><br><br>
   <sub>Language: <strong>Dart</strong> · Stars: <strong>3</strong></sub>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/cian-lien/rung"><strong>Rung</strong></a><br>
+  <a href="https://github.com/kieranlien/rung"><strong>Rung</strong></a><br>
   <sub>开源求职冲刺全流程工作台，集成实时 A4 简历排版、JD 匹配、AI Diff 审阅、模拟面试与脱敏在线分享。</sub><br><br>
   <sub>Language: <strong>TypeScript</strong> · Stars: <strong>2</strong></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/cian-lien/matrix"><strong>matrix</strong></a><br>
+  <a href="https://github.com/kieranlien/matrix"><strong>matrix</strong></a><br>
   <sub>用 Rust 构建的前端脚手架。</sub><br><br>
   <sub>Language: <strong>Rust</strong> · Stars: <strong>1</strong></sub>
 </td>
@@ -95,7 +95,7 @@
 
 ## 📈 GitHub Activity
 
-![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cian-lien&theme=github)
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kieranlien&theme=github)
 
 ## 🧭 成长路线
 
@@ -105,7 +105,7 @@
 
 ## 🤝 Connect
 
-[![GitHub](https://img.shields.io/badge/-cian--lien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/cian-lien)
+[![GitHub](https://img.shields.io/badge/-kieranlien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kieranlien)
 [![Email](https://img.shields.io/badge/-cianlien06%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cianlien06@gmail.com)
 
 正在寻找广州 / 深圳的 **AI 全栈 / Go 后端** 机会，也欢迎志同道合的朋友一起交流 🙌
