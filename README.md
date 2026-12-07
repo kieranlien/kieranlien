@@ -1,8 +1,8 @@
 # Hi, I'm Cian Lien 👋
 
-🤖 AI 全栈工程师 | ⚙️ Go 后端 | 🖥️ 前端出身
+AI 全栈工程师
 
-具备前端、Go 后端与 AI Agent 应用开发经验的全栈工程师。以 Python 与 Linux 入门编程，2021 年转向前端（Vue / React / Next.js / UniApp），2024 年学习 Java 与微服务，2025 年开始做 AI Agent 应用，2026 年独立负责 Go 后端项目，能把一个 AI 功能从后端一路交付到前端。
+2021 接触编程
 
 [![GitHub](https://img.shields.io/badge/GitHub-kieranlien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kieranlien)
 [![Email](https://img.shields.io/badge/Email-cianlien06%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cianlien06@gmail.com)
