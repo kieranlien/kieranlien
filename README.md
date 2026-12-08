@@ -1,8 +1,6 @@
-# Hi, I'm Kieran Lien 👋
+![Kieran Lien — AI Full-Stack Engineer · Go · React · Agent Engineering](./assets/readme/profile-banner.webp)
 
-AI 全栈工程师
-
-2021 接触编程
+AI 全栈工程师 · 2021 接触编程
 
 [![GitHub](https://img.shields.io/badge/GitHub-kieranlien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kieranlien)
 [![Email](https://img.shields.io/badge/Email-cianlien06%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cianlien06@gmail.com)
@@ -25,8 +23,8 @@ AI 全栈工程师
 
 **后端 & 中间件**
 
-![Go](https://img.shields.io/badge/Go-00add8?style=flat-square&logo=go&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ecf?style=flat-square&logo=gin&logoColor=white)
+![Go](./assets/readme/badges/go.svg)
+![Gin](./assets/readme/badges/gin.svg)
 ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
 ![Kafka](https://img.shields.io/badge/Kafka-231f20?style=flat-square&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-ff6600?style=flat-square&logo=rabbitmq&logoColor=white)
