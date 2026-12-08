@@ -115,12 +115,6 @@ AI 全栈工程师 · 2021 接触编程
 
 ![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kieranlien&theme=github)
 
-## 🧭 成长路线
-
-```
-2021 自学前端 → 2023 Java → 2024 AI Agent → 2025 前端开发 → 2026 Go 后端 + AI 全栈
-```
-
 ## 🤝 Connect
 
 [![GitHub](https://img.shields.io/badge/-kieranlien-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kieranlien)
