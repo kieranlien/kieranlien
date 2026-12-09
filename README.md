@@ -72,7 +72,6 @@ AI 全栈工程师 · 2021 接触编程
 <p><sub>贡献者</sub></p>
 <p>为双语播客与 YouTube 学习工具修复实际使用问题，以下贡献均已合入：</p>
 <ul>
-<li><a href="https://github.com/joeseesun/subcast/pull/10">#10 · 改进 macOS 安装体验</a>：调整 DMG 图标布局、Retina 背景和中英双语拖拽提示。</li>
 </ul>
 </td>
 <td width="50%" valign="top">
