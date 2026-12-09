@@ -70,7 +70,7 @@ AI 全栈工程师 · 2021 接触编程
 <td width="50%" valign="top">
 <p><a href="https://github.com/joeseesun/subcast"><img src="./assets/readme/subcast.webp" alt="subcast：双语播客与 YouTube 学习工具，上游仓库 407 Stars"></a></p>
 <p><sub>贡献者</sub></p>
-<p>双语播客与 YouTube 学习工具，以下贡献均已合入：</p>
+<p>双语播客与 YouTube 学习工具，提供字幕对照、AI 导读和问答。</p>
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/kieranlien/CandleAxis"><img src="./assets/readme/candleaxis.webp" alt="CandleAxis：Flutter 交互式金融图表，3 Stars"></a></p>
