@@ -63,7 +63,7 @@ AI 全栈工程师 · 2021 接触编程
 <td width="50%" valign="top">
 <p><a href="https://github.com/air-verse/air"><img src="./assets/readme/air.webp" alt="Air：Go 应用热重载工具，上游仓库 24,167 Stars"></a></p>
 <p><sub>贡献者</sub></p>
-<p>Go 应用开发时的自动重新构建与重启工具。</p>
+<p>Go 应用热重载工具，</p>
 </td>
 </tr>
 <tr>
