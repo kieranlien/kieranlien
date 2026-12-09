@@ -74,7 +74,7 @@ AI 全栈工程师 · 2021 接触编程
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/kieranlien/CandleAxis"><img src="./assets/readme/candleaxis.webp" alt="CandleAxis：Flutter 交互式金融图表，3 Stars"></a></p>
-<p>Flutter 金融图表组件，支持 K 线、分时与深度图，提供缩放、十字线、技术指标、买卖点标记和绘图工具，附 iOS / Android 演示。</p>
+<p>Flutter 金融图表组件，支持 K 线、深度图、技术指标与交互绘图。</p>
 <p><code>Flutter</code> · <code>Dart</code></p>
 </td>
 </tr>
