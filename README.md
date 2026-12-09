@@ -86,7 +86,7 @@ AI 全栈工程师 · 2021 接触编程
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/kieranlien/matrix"><img src="./assets/readme/matrix.webp" alt="matrix：Rust 前端项目脚手架，1 Star"></a></p>
-<p>用 Rust 编写的 Vite 项目脚手架。交互选择 React、Vue 或 Vanilla 模板，自动识别包管理器并生成项目；支持 SWC、React Compiler 和 Rolldown 变换。</p>
+<p>Rust 编写的 Vite 脚手架，交互选择 React、Vue 或 Vanilla 模板，自动识别包管理器并生成项目；支持 SWC、React Compiler 和 Rolldown 变换。</p>
 <p><code>Rust</code> · <code>Clap</code> · <code>Vite</code></p>
 </td>
 </tr>
