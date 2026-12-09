@@ -64,7 +64,6 @@ AI 全栈工程师 · 2021 接触编程
 <p><a href="https://github.com/air-verse/air"><img src="./assets/readme/air.webp" alt="Air：Go 应用热重载工具，上游仓库 24,167 Stars"></a></p>
 <p><sub>贡献者</sub></p>
 <p>Go 应用开发时的自动重新构建与重启工具。</p>
-<p><a href="https://github.com/air-verse/air/pull/968">#968 · 修复新增目录后的热重载</a>：将整个带文件的目录移入项目时，正确发现文件并触发重新构建，避免继续运行旧版本。已合入。</p>
 </td>
 </tr>
 <tr>
