@@ -98,7 +98,7 @@ AI 全栈工程师 · 2021 接触编程
 </td>
 <td width="50%" valign="top">
 <p><a href="https://github.com/kieranlien/web-live2d-previewer"><img src="./assets/readme/live2d.webp" alt="Live2D Web Previewer：浏览器里的模型预览工具，0 Stars"></a></p>
-<p>浏览器里的 Live2D 模型预览工具，测试视线跟随、点击交互、表情切换和动作播放。内置 8 个模型，支持响应式画布与深色界面。</p>
+<p>浏览器里的 Live2D 模型预览工具，支持视线跟随、表情切换和动作播放。</p>
 <p><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>PixiJS</code> · <code>Live2D Cubism</code></p>
 </td>
 </tr>
