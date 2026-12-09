@@ -69,7 +69,7 @@ AI 全栈工程师 · 2021 接触编程
 <tr>
 <td width="50%" valign="top">
 <p><a href="https://github.com/joeseesun/subcast"><img src="./assets/readme/subcast.webp" alt="subcast：双语播客与 YouTube 学习工具，上游仓库 407 Stars"></a></p>
-<p><sub>参与贡献</sub></p>
+<p><sub>贡献者</sub></p>
 <p>为双语播客与 YouTube 学习工具修复实际使用问题，以下贡献均已合入：</p>
 <ul>
 <li><a href="https://github.com/joeseesun/subcast/pull/140">#140 · 补全 Anki 例句原声</a>：音源不支持 HTTP Range 时，复用完整音频缓存完成截取，避免导出卡片丢失例句音频。</li>
