@@ -93,7 +93,7 @@ AI 全栈工程师 · 2021 接触编程
 <tr>
 <td width="50%" valign="top">
 <p><a href="https://github.com/kieranlien/cian-world"><img src="./assets/readme/bedroom.webp" alt="Kieran Lien’s Bedroom：可探索的 3D 个人博客，0 Stars"></a></p>
-<p>一个可以走进来探索的 3D 个人博客。打开电脑看作品，翻开日记读文章，开关台灯、摸摸猫，看房间光线与声音随昼夜变化。</p>
+<p>可探索的 3D 个人博客，打开电脑看作品，翻开日记读文章，开关台灯、摸摸猫，看房间光线与声音随昼夜变化。</p>
 <p><code>React Three Fiber</code> · <code>Three.js</code> · <code>Blender</code> · <code>TypeScript</code></p>
 </td>
 <td width="50%" valign="top">
