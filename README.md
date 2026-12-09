@@ -58,6 +58,7 @@ AI 全栈工程师 · 2021 接触编程
 <td width="50%" valign="top">
 <p><a href="https://github.com/codewhale-hq/Codewhale"><img src="./assets/readme/codewhale.webp" alt="CodeWhale：Rust 编程 Agent，上游仓库 41,221 Stars"></a></p>
 <p><sub>贡献者</sub></p>
+<p>Rust 编写的 AI 编程助手，支持多模型、终端交互与 MCP 工具。</p>
 <p><a href="https://github.com/codewhale-hq/Codewhale/pull/1992">#1992 · 修复 LoongArch64 构建兼容性</a>：升级 <code>portable-pty</code>，解决底层依赖在龙架构 Linux 上的编译错误。已合入。</p>
 </td>
 <td width="50%" valign="top">
