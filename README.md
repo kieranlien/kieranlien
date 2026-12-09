@@ -81,7 +81,7 @@ AI 全栈工程师 · 2021 接触编程
 <tr>
 <td width="50%" valign="top">
 <p><a href="https://github.com/kieranlien/rung"><img src="./assets/readme/rung.webp" alt="Rung：AI 求职工作台，1 Star"></a></p>
-<p>从写简历到准备面试的求职工作台。实时预览 A4 排版、运行本地 ATS 诊断，对照岗位 JD 优化内容，逐条审阅 AI 修改；支持模拟面试、浏览器 PDF 导出与脱敏分享快照。</p>
+<p>求职准备工作台，实时预览 A4 排版、运行本地 ATS 诊断，对照岗位 JD 优化内容，逐条审阅 AI 修改；支持模拟面试、浏览器 PDF 导出与脱敏分享快照。</p>
 <p><code>React</code> · <code>TypeScript</code> · <code>TanStack Start</code> · <code>Hono</code> · <code>tRPC</code> · <code>AI SDK</code> · <code>PostgreSQL</code></p>
 </td>
 <td width="50%" valign="top">
