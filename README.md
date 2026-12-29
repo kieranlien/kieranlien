@@ -80,7 +80,7 @@ AI 全栈工程师 · 2021 接触编程
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><a href="https://github.com/kieranlien/anefold"><img src="./assets/readme/anefold.webp" alt="Anefold：AI 求职工作台，1 Star"></a></p>
+<p><a href="https://github.com/kieranlien/anefold"><img src="./assets/readme/anefold-wide.webp" alt="Anefold：AI 求职工作台，1 Star"></a></p>
 <p>开源 AI 求职工作台，集成简历排版、岗位匹配、AI 修改审阅与模拟面试。</p>
 <p><code>React</code> · <code>TypeScript</code> · <code>TanStack Start</code> · <code>Hono</code> · <code>tRPC</code> · <code>AI SDK</code> · <code>PostgreSQL</code></p>
 </td>
